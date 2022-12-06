@@ -47,8 +47,7 @@ There are several key differences between iterative and incremental development 
 * Iterative and incremental development allows for frequent feedback and iteration, whereas the waterfall model is more focused on upfront planning and a fixed, linear sequence of activities.
 * Iterative and incremental development is better suited to complex and rapidly changing environments, whereas the waterfall model is more suitable for well-defined and stable environments.
 * Iterative and incremental development emphasizes working software as the primary measure of progress, whereas the waterfall model focuses on documentation and deliverables.
-* Overall, iterative and incremental development is a more modern and agile approach to software development, whereas the waterfall methodology is a more traditional and linear approach. Both approaches have their strengths and weaknesses, and the best approach to use will depend on the specific circumstances and requirements of the project.
-
+* Overall, iterative and incremental development is a more modern and agile approach to software development, whereas the waterfall methodology is a more traditional and linear approach. 
 
 
 
