@@ -37,3 +37,20 @@ In the 1990s, the agile movement emerged as a response to the perceived limitati
 
 Today, iterative and incremental development is widely used in the software industry, and is considered to be an essential component of agile development methodologies. It continues to evolve and adapt to the changing needs of the industry, and is seen as a key enabler of innovation and rapid progress in software development.
 
+## Difference to waterfall
+
+The waterfall methodology, on the other hand, is a traditional software development methodology that follows a linear and sequential approach to software development. In the waterfall model, the development process is divided into distinct phases, such as requirements gathering, design, implementation, testing, and deployment. Each phase must be completed in its entirety before moving on to the next one, and there is little or no overlap between the phases.
+
+There are several key differences between iterative and incremental development and the waterfall methodology. Some of the most significant differences include:
+
+Iterative and incremental development emphasizes collaboration, flexibility, and adaptability, whereas the waterfall methodology is more rigid and prescriptive.
+Iterative and incremental development allows for frequent feedback and iteration, whereas the waterfall model is more focused on upfront planning and a fixed, linear sequence of activities.
+Iterative and incremental development is better suited to complex and rapidly changing environments, whereas the waterfall model is more suitable for well-defined and stable environments.
+Iterative and incremental development emphasizes working software as the primary measure of progress, whereas the waterfall model focuses on documentation and deliverables.
+Overall, iterative and incremental development is a more modern and agile approach to software development, whereas the waterfall methodology is a more traditional and linear approach. Both approaches have their strengths and weaknesses, and the best approach to use will depend on the specific circumstances and requirements of the project.
+
+
+
+
+
+
