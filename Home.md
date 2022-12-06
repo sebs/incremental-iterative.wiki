@@ -8,6 +8,19 @@ The incremental nature of this approach means that each phase of development add
 
 Overall, iterative and incremental development is a flexible and adaptable approach that allows teams to respond to changing requirements and to deliver value to the customer quickly and efficiently.
 
+## Increment 
+
+The word "increment" originated from the Latin word "incrementum," which means "increase" or "addition." This word is derived from the Latin prefix "in-" (meaning "in" or "into") and the root word "crescere" (meaning "to grow" or "to increase"). This word was first used in English in the 14th century to refer to the act of increasing or adding to something in a systematic and orderly manner. Over time, the word has been used in a variety of different contexts, including mathematics, science, and programming.
+
+In the context of project management, incrementing can refer to the process of adding onto or expanding upon the scope of a project. This might involve adding new features or functionality to the project, or incorporating new ideas and requirements into the project plan. The goal of incrementing in this context is typically to improve the project and make it more effective or valuable. This is often done through a series of small changes or additions, rather than trying to overhaul the entire project all at once. This can help to minimize risk and keep the project on track by allowing for gradual and incremental improvements.
+
+## Iterate
+
+The word "iterative" originated from the Latin word "iteratus," which means "repeated" or "done again." This word is derived from the Latin root "iter" (meaning "a going" or "a path") and the suffix "-atus" (used to form adjectives). This word was first used in English in the 16th century to refer to something that is repeated or done again in a systematic and orderly manner. Over time, the word has been used in a variety of different contexts, including mathematics, science, and programming.
+
+In the context of project management, iterating can refer to the process of reworking or refining a project to improve it or make it more effective. This might involve making changes to the project plan, modifying the project's scope or objectives, or revising the project's timeline. The goal of iterating in this context is typically to make the project more efficient, effective, or valuable. This is often done through a series of small changes or refinements, rather than trying to completely overhaul the entire project all at once. This can help to minimize risk and keep the project on track by allowing for gradual and incremental improvements.
+
+
 ## Phases
 
 Each iteration typically involves completing a specific set of tasks, such as designing a feature, implementing it, testing it, and integrating it with the rest of the system. This approach allows the team to make progress on the project in a more structured and organized manner, and to incorporate feedback and learnings from each iteration into the next one.
